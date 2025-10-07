@@ -9,11 +9,11 @@ export const Hero = () => {
       </div>
       {/* Hero Content */}
       <div className="absolute inset-0 flex flex-col items-center justify-center px-4 text-center">
-        <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 max-w-3xl">
-          Find your place anywhere
+        <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 max-w-3xl leading-tight">
+          Discover Your Perfect Escape
         </h1>
-        <p className="text-xl text-white mb-8 max-w-xl">
-          Discover unique stays to live, work, or just relax.
+        <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-2xl font-light">
+          From cozy cabins to luxury villas, find extraordinary places that feel like home
         </p>
         {/* Search Box */}
         <div className="bg-white rounded-full shadow-lg p-2 max-w-4xl w-full">
