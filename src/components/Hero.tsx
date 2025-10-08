@@ -10,7 +10,7 @@ export const Hero = () => {
       {/* Hero Content */}
       <div className="absolute inset-0 flex flex-col items-center justify-center px-4 text-center">
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 max-w-3xl">
-          Find your place anywhere
+          Find your place
         </h1>
         <p className="text-xl text-white mb-8 max-w-xl">
           Discover unique stays to live, work, or just relax.
@@ -31,7 +31,7 @@ export const Hero = () => {
               <div className="text-gray-500 text-sm mt-1">Add guests</div>
             </div>
             <div className="p-2 flex items-center justify-center">
-              <button className="bg-[#FF385C] text-white p-3 rounded-full hover:bg-[#E31C5F] transition-colors">
+              <button className="bg-blue-600 text-white p-3 rounded-full hover:bg-blue-700 transition-colors">
                 <SearchIcon size={20} />
               </button>
             </div>
