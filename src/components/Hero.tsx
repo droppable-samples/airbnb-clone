@@ -16,7 +16,7 @@ export const Hero = () => {
           Discover unique stays to live, work, or just relax.
         </p>
         {/* Search Box */}
-        <div className="bg-white rounded-full shadow-lg p-2 max-w-4xl w-full">
+        <div className="bg-white rounded-full shadow-lg p-2 max-w-4xl w-full" style={{ fontFamily: 'Georgia, serif', fontSize: '20px', fontWeight: 'bold', color: 'rgb(220, 53, 69)' }}>
           <div className="flex flex-col md:flex-row">
             <div className="flex-1 p-2 md:border-r border-gray-200">
               <div className="font-medium text-sm">Where</div>

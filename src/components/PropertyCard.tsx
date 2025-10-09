@@ -17,7 +17,7 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
   dates
 }) => {
   return <div className="group cursor-pointer">
-      <div className="relative aspect-square overflow-hidden rounded-xl mb-2">
+      <div className="relative aspect-square overflow-hidden mb-2">
         <img src={imageUrl} alt={title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
         <button className="absolute top-3 right-3 text-white hover:text-[#FF385C]">
           <HeartIcon className="h-6 w-6" />
